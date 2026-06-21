@@ -16,6 +16,7 @@ import {
   Sparkles,
   AlertTriangle,
   Flame,
+  Shield,
 } from 'lucide-react'
 
 function getEventIcon(type: StatusEvent['type']) {
@@ -36,6 +37,8 @@ function getEventIcon(type: StatusEvent['type']) {
       return <AlertTriangle size={14} className="text-red-300" />
     case 'retro_check_in':
       return <RotateCcw size={14} className="text-blue-400" />
+    case 'shield_consumed':
+      return <Shield size={14} className="text-emerald-400" />
   }
 }
 
@@ -57,6 +60,8 @@ function getEventColor(type: StatusEvent['type']) {
       return 'border-red-400/30 bg-red-950/20'
     case 'retro_check_in':
       return 'border-blue-500/30 bg-blue-950/20'
+    case 'shield_consumed':
+      return 'border-emerald-500/30 bg-emerald-950/20'
   }
 }
 

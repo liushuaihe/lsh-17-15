@@ -277,6 +277,10 @@ export const useStore = create<AppState & AppActions>()(
     }),
     {
       name: 'xiuxian-checkin-storage',
+      partialize: (state) => {
+        const { initialized, ...rest } = state
+        return rest
+      },
     }
   )
 )
